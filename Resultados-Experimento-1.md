@@ -2,7 +2,7 @@ _**# [Enlace al video demostrativo]()**_
 
 **# ### Evidencia Falla Modulo-pedidos-1 (Componente Principal)**
 
-<img width="1953" height="980" alt="image (1)" src="https://github.com/user-attachments/assets/c38b1d74-3244-487e-83cf-faf11124da43" />
+[<img width="1953" height="980" alt="image (1)" src="https://github.com/user-attachments/assets/c38b1d74-3244-487e-83cf-faf11124da43" />](https://github.com/user-attachments/assets/c38b1d74-3244-487e-83cf-faf11124da43)
 
 **# Log de Errores en Falla Modulo-pedidos-1 (Componente Principal)**
 
