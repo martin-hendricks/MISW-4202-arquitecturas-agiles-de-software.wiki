@@ -3,7 +3,7 @@
 **# ### Evidencia Falla Modulo-pedidos-1 (Componente Principal)**
 
 <img src="https://github.com/user-attachments/assets/5767d8d5-def1-49d7-a8a6-563e22831ccd" width="1200"> 
-<img width="1953" height="980" alt="image (1)" src="https://github.com/user-attachments/assets/5767d8d5-def1-49d7-a8a6-563e22831ccd" />
+<img width="1953" height="560" alt="image (1)" src="https://github.com/user-attachments/assets/5767d8d5-def1-49d7-a8a6-563e22831ccd" />
 
 **# Log de Errores en Falla Modulo-pedidos-1 (Componente Principal)**
 
