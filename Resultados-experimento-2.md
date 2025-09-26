@@ -8,5 +8,3 @@
 
 * Captura 3
 
-
-## Archivos Logs
