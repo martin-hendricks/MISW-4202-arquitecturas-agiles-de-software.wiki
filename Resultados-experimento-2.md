@@ -3,8 +3,8 @@
 ## Capturas
 
 * Logs General
-<img width="1900" height="350" alt="image" src="https://github.com/user-attachments/assets/fccbbf44-c9cb-499e-9b06-69a0c287cd62" />
+<img width="1919" height="629" alt="image" src="https://github.com/user-attachments/assets/5b45e76d-2775-4824-a11a-bbbbaa620f06" />
 
 
 * Eventos
-<img width="1412" height="509" alt="image" src="https://github.com/user-attachments/assets/ca6fb167-5fef-4d52-a646-c50afe0d71ec" />
+<img width="1909" height="624" alt="image" src="https://github.com/user-attachments/assets/29ea7a11-bfb8-4b9d-a102-3e2d050cfa0c" />
