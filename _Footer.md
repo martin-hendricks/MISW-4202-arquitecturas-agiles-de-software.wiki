@@ -1,1 +1,1 @@
-[Link al video](www.google.com)
+[Link al video]
